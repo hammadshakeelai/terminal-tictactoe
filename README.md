@@ -1,26 +1,22 @@
-# 🎮 Terminal Tic-Tac-Toe (Windows PowerShell Style)
+# Terminal Tic-Tac-Toe
 
-```text
-╭──────────────────────────────────────────────────────────────────────────╮
-│  ████████╗██╗ ██████╗████████╗ █████╗  ██████╗████████╗ ██████╗ ███████╗ │
-│  ╚══██╔══╝██║██╔════╝╚══██╔══╝██╔══██╗██╔════╝╚══██╔══╝██╔═══██╗██╔════╝ │
-│     ██║   ██║██║        ██║   ███████║██║        ██║   ██║   ██║█████╗   │
-│     ██║   ██║██║        ██║   ██╔══██║██║        ██║   ██║   ██║██╔══╝   │
-│     ██║   ██║╚██████╗   ██║   ██║  ██║╚██████╗   ██║   ╚██████╔╝███████╗ │
-│     ╚═╝   ╚═╝ ╚═════╝   ╚═╝   ╚═╝  ╚═╝ ╚═════╝   ╚═╝    ╚═════╝ ╚══════╝ │
-│                                                                          │
-│   🎮 Python Tic-Tac-Toe • Windows Terminal Edition (safetynet2)          │
-│   🎲 Default: 1 Player vs Random Bot  •  🔄 Restart: Button or Ctrl+R    │
-╰──────────────────────────────────────────────────────────────────────────╯
-```
+A PowerShell-style browser game for desktop and mobile. I wrote the original Python version in my first semester in 2024. This version runs the game logic in TypeScript and lets you inspect the Python source in the terminal interface.
 
-> **My first ever project during python fundamentals, first semester 2024 in raw python on terminal**
+## Win in five moves
 
-A retro-modern web terminal application styled after **Windows Terminal / PowerShell** (inspired by [`hammadshakeelai/cli-chatbot`](https://github.com/hammadshakeelai/cli-chatbot)), running the interactive Tic-Tac-Toe Python game originally created in [`hammadshakeelai/safetynet2`](https://github.com/hammadshakeelai/safetynet2).
+[Open the terminal](https://hammadshakeelai.github.io/terminal-tictactoe/), type `mode pvp` and press Enter. This gives you control of both players. Type each move separately and press Enter after each one.
 
-Built for desktop and mobile, with **automatic GitHub Pages deployment**.
+| Turn | X | O |
+| --- | --- | --- |
+| 1 | 1 | 4 |
+| 2 | 2 | 5 |
+| 3 | 3 | — |
 
----
+X completes the top row before O can finish the middle one. Type `restart` or select **Restart** for a fresh board. Type `help` to see the other modes.
+
+[![Completed game with X across the top row](docs/walkthrough.png)](https://hammadshakeelai.github.io/terminal-tictactoe/)
+
+[Board and win conditions](src/game/tictactoe_engine.ts) · [Terminal commands](src/components/Terminal.tsx)
 
 ## 🌟 Features
 
@@ -146,5 +142,5 @@ When inside the web terminal, you can type:
 
 ## 📜 Credits
 
-- Python code from [`hammadshakeelai/safetynet2`](https://github.com/hammadshakeelai/safetynet2)
+- Python code from my original `safetynet2` project (private)
 - Terminal design language inspired by [`hammadshakeelai/cli-chatbot`](https://github.com/hammadshakeelai/cli-chatbot)
